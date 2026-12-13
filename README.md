@@ -1,2 +1,2 @@
 # triathlon
-a repository dedicated to analyzing triathlon results
+A repository dedicated to analyzing triathlon results
